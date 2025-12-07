@@ -1,0 +1,7 @@
+Stage,Machine_Name,Capacity_kg_per_day,Efficiency,Waste_Percent
+6,Spinning Frame,450,0.9,0.01
+5,3rd Drawing,600,0.85,0.015
+4,2nd Drawing,800,0.85,0.015
+3,1st Drawing,900,0.85,0.015
+2,Finisher Card,1500,0.85,0.03
+1,Breaker Card,2500,0.8,0.04
